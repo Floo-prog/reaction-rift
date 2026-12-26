@@ -1,0 +1,32 @@
+1
+00:00:00,500 --> 00:00:04,000
+Reaction Rift — a 45-second Cloud9 booth mini game.
+
+2
+00:00:04,000 --> 00:00:09,000
+Type your name, hit Start. No tutorial needed.
+
+3
+00:00:09,000 --> 00:00:18,000
+Hit the glowing rifts. Faster hits and streaks multiply your score.
+
+4
+00:00:18,000 --> 00:00:26,000
+Gold stars are worth bonus points. Targets expire faster as time runs down.
+
+5
+00:00:26,000 --> 00:00:33,000
+Watch out: gray decoys cost 30 points and reset your streak.
+
+6
+00:00:33,000 --> 00:00:44,000
+More decoys appear late in the run. Reaction time is tracked every hit.
+
+7
+00:00:44,000 --> 00:00:50,000
+Final score, accuracy, average reaction time and rank.
+
+8
+00:00:50,000 --> 00:00:56,000
+Scores land on the local booth leaderboard — offline, no Wi-Fi needed.
+Next player resets cleanly. Built with JetBrains IntelliJ IDEA.

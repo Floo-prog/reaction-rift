@@ -1,0 +1,220 @@
+Style (Proofreading)
+  Identifies and highlights issues with writing style in your text. To view and update your current writing style settings, go to
+  Settings | Editor | Natural Languages | Grammar and Style.
+  Inspection ID: GrazieStyle
+
+  README.md:23      [STYLE_SUGGESTION] American English uses 'license'
+  README.md:26      [STYLE_SUGGESTION] American English uses 'license'
+  README.md:33      [STYLE_SUGGESTION] American English uses '-iz-' in suffixes
+  index.html:15     [STYLE_SUGGESTION] American English uses 'gray'
+
+Signature mismatch (JavaScript and TypeScript | General)
+  Reports a JavaScript call expression where the arguments do not match the signature of the referenced function, including the types of arguments and their number.
+  Also, reports if the overloading function doesn't match the overloaded one in terms of parameters and return types.
+  TypeScript code is ignored.
+  Inspection ID: JSCheckFunctionSignatures
+
+  demo/capture_demo.mjs:26     [WEAK WARNING] Invalid number of arguments, expected 6
+
+Unused global symbol (JavaScript and TypeScript | Unused symbols)
+  Reports an unused globally accessible public function, variable, class, or property.
+  Inspection ID: JSUnusedGlobalSymbols
+
+  game.js:7       [WARNING] Unused constant RUN_SECONDS
+  game.js:8       [WARNING] Unused constant GRID
+  game.js:9       [WARNING] Unused constant KEYS
+  game.js:10      [WARNING] Unused constant STORAGE_KEY
+  game.js:13      [WARNING] Unused function multiplierFor
+  game.js:18      [WARNING] Unused function scoreForHit
+  game.js:24      [WARNING] Unused function rankFor
+  game.js:33      [WARNING] Unused function targetLifetimeMs
+  game.js:38      [WARNING] Unused function decoyCount
+  game.js:43      [WARNING] Unused function addToLeaderboard
+  game.js:49      [WARNING] Unused property multiplierFor
+  game.js:49      [WARNING] Unused property scoreForHit
+  game.js:49      [WARNING] Unused property rankFor
+  game.js:49      [WARNING] Unused property targetLifetimeMs
+  game.js:49      [WARNING] Unused property decoyCount
+  game.js:49      [WARNING] Unused property addToLeaderboard
+  game.js:74      [WARNING] Unused function beep
+  game.js:87      [WARNING] Unused function loadBoard
+  game.js:90      [WARNING] Unused function renderBoard
+  game.js:102     [WARNING] Unused function draw
+  game.js:112     [WARNING] Unused function clearCells
+  game.js:116     [WARNING] Unused function spawn
+  game.js:141     [WARNING] Unused function hit
+  game.js:166     [WARNING] Unused function start
+  game.js:184     [WARNING] Unused function finish
+  game.js:206     [WARNING] Unused function resetForNextPlayer
+
+Unresolved reference (JavaScript and TypeScript | General)
+  Reports an unresolved reference in JavaScript code.
+  Inspection ID: JSUnresolvedReference
+
+  game.test.js:3               [WEAK WARNING] <html>Unresolved function or method <code><span style="">require()</span></code></html>
+  game.test.js:4               [WEAK WARNING] <html>Unresolved function or method <code><span style="">require()</span></code></html>
+  game.test.js:5               [WEAK WARNING] <html>Unresolved function or method <code><span style="">require()</span></code></html>
+  game.test.js:8               [WEAK WARNING] Element is not exported
+  game.test.js:9               [WEAK WARNING] Element is not exported
+  game.test.js:13              [WEAK WARNING] Element is not exported
+  game.test.js:14              [WEAK WARNING] Element is not exported
+  game.test.js:15              [WEAK WARNING] Element is not exported
+  game.test.js:16              [WEAK WARNING] Element is not exported
+  game.test.js:17              [WEAK WARNING] Element is not exported
+  game.test.js:21              [WEAK WARNING] Element is not exported
+  game.test.js:21              [WEAK WARNING] Element is not exported
+  game.test.js:22              [WEAK WARNING] Element is not exported
+  game.test.js:22              [WEAK WARNING] Element is not exported
+  game.test.js:23              [WEAK WARNING] Element is not exported
+  game.test.js:27              [WEAK WARNING] Element is not exported
+  game.test.js:27              [WEAK WARNING] Element is not exported
+  game.test.js:28              [WEAK WARNING] Element is not exported
+  game.test.js:29              [WEAK WARNING] Element is not exported
+  game.test.js:30              [WEAK WARNING] Element is not exported
+  game.test.js:34              [WEAK WARNING] Element is not exported
+  game.test.js:35              [WEAK WARNING] Element is not exported
+  game.test.js:41              [WEAK WARNING] Element is not exported
+  game.test.js:44              [WEAK WARNING] Unresolved variable score
+  game.test.js:45              [WEAK WARNING] Element is not exported
+  game.test.js:47              [WEAK WARNING] Element is not exported
+  demo/capture_demo.mjs:20     [WEAK WARNING] <html>Unresolved function or method <code><span style="">executablePath()</span></code></html>
+  demo/capture_demo.mjs:23     [WEAK WARNING] Unresolved variable args
+  game.js:48                   [WEAK WARNING] Unresolved variable or type module
+  game.js:48                   [WEAK WARNING] Unresolved variable or type module
+  game.js:49                   [WEAK WARNING] Unresolved variable or type module
+  game.js:77                   [WEAK WARNING] Unresolved variable webkitAudioContext
+  game.js:97                   [WEAK WARNING] Unresolved variable score
+  game.js:97                   [WEAK WARNING] Unresolved variable avgMs
+  game.js:97                   [WEAK WARNING] Unresolved variable rank
+  game.js:118                  [WEAK WARNING] Unresolved variable timeLeft
+  game.js:122                  [WEAK WARNING] Unresolved variable hits
+  game.js:122                  [WEAK WARNING] Unresolved variable hits
+  game.js:135                  [WEAK WARNING] Unresolved variable misses
+  game.js:145                  [WEAK WARNING] Unresolved variable spawnedAt
+  game.js:146                  [WEAK WARNING] Unresolved variable reactions
+  game.js:147                  [WEAK WARNING] Unresolved variable streak
+  game.js:147                  [WEAK WARNING] Unresolved variable bestStreak
+  game.js:147                  [WEAK WARNING] Unresolved variable streak
+  game.js:147                  [WEAK WARNING] Unresolved variable hits
+  game.js:148                  [WEAK WARNING] Unresolved variable streak
+  game.js:151                  [WEAK WARNING] Unresolved variable streak
+  game.js:155                  [WEAK WARNING] Unresolved variable misses
+  game.js:155                  [WEAK WARNING] Unresolved variable score
+  game.js:159                  [WEAK WARNING] Unresolved variable misses
+  game.js:179                  [WEAK WARNING] Unresolved variable timeLeft
+  game.js:187                  [WEAK WARNING] Unresolved variable hits
+  game.js:187                  [WEAK WARNING] Unresolved variable misses
+  game.js:188                  [WEAK WARNING] Unresolved variable hits
+  game.js:189                  [WEAK WARNING] Unresolved variable reactions
+  game.js:190                  [WEAK WARNING] Unresolved variable reactions
+  game.js:190                  [WEAK WARNING] Unresolved variable reactions
+  game.js:191                  [WEAK WARNING] Unresolved variable score
+  game.js:192                  [WEAK WARNING] Unresolved variable score
+  game.js:196                  [WEAK WARNING] Unresolved variable score
+  game.js:198                  [WEAK WARNING] Unresolved variable hits
+  game.js:199                  [WEAK WARNING] Unresolved variable bestStreak
+  game.js:201                  [WEAK WARNING] Unresolved variable score
+
+Grammar (Proofreading)
+  Reports grammar mistakes in your text. You can configure the inspection in
+  Settings | Editor | Natural Languages | Grammar and Style.
+  Inspection ID: GrazieInspection
+
+  README.md:40     [GRAMMAR_ERROR] Did you mean 'except'?
+
+Missing module dependency (JavaScript and TypeScript | Imports and dependencies)
+  Reports a module from a require() call or an import statement that is not installed or is not listed in package.json dependencies.
+  Suggests installing the module and/or including it into package.json.
+  For require() calls, works only in the files from the scope of Node.js Core JavaScript library.
+  Inspection ID: NpmUsedModulesInstalled
+
+  demo/capture_demo.mjs:11     [WEAK WARNING] Module is not installed
+  demo/capture_demo.mjs:12     [WEAK WARNING] Module is not installed
+
+Unresolved custom property (CSS | Invalid elements)
+  Reports an unresolved reference to a custom property
+  among the arguments of the var() function.
+  Inspection ID: CssUnresolvedCustomProperty
+
+  styles.css:7      [ERROR] Cannot resolve <code>--ink</code> custom property
+  styles.css:8      [ERROR] Cannot resolve <code>--bg</code> custom property
+  styles.css:10     [ERROR] Cannot resolve <code>--accent</code> custom property
+  styles.css:12     [ERROR] Cannot resolve <code>--accent</code> custom property
+  styles.css:13     [ERROR] Cannot resolve <code>--muted</code> custom property
+  styles.css:14     [ERROR] Cannot resolve <code>--panel</code> custom property
+  styles.css:14     [ERROR] Cannot resolve <code>--radius</code> custom property
+  styles.css:16     [ERROR] Cannot resolve <code>--muted</code> custom property
+  styles.css:19     [ERROR] Cannot resolve <code>--panel2</code> custom property
+  styles.css:19     [ERROR] Cannot resolve <code>--ink</code> custom property
+  styles.css:21     [ERROR] Cannot resolve <code>--panel2</code> custom property
+  styles.css:21     [ERROR] Cannot resolve <code>--ink</code> custom property
+  styles.css:22     [ERROR] Cannot resolve <code>--accent</code> custom property
+  styles.css:23     [ERROR] Cannot resolve <code>--accent</code> custom property
+  styles.css:26     [ERROR] Cannot resolve <code>--muted</code> custom property
+  styles.css:27     [ERROR] Cannot resolve <code>--muted</code> custom property
+  styles.css:31     [ERROR] Cannot resolve <code>--panel</code> custom property
+  styles.css:32     [ERROR] Cannot resolve <code>--muted</code> custom property
+  styles.css:35     [ERROR] Cannot resolve <code>--good</code> custom property
+  styles.css:35     [ERROR] Cannot resolve <code>--accent</code> custom property
+  styles.css:38     [ERROR] Cannot resolve <code>--radius</code> custom property
+  styles.css:43     [ERROR] Cannot resolve <code>--hot</code> custom property
+  styles.css:45     [ERROR] Cannot resolve <code>--gold</code> custom property
+  styles.css:47     [ERROR] Cannot resolve <code>--decoy</code> custom property
+  styles.css:52     [ERROR] Cannot resolve <code>--accent</code> custom property
+  styles.css:55     [ERROR] Cannot resolve <code>--muted</code> custom property
+  styles.css:58     [ERROR] Cannot resolve <code>--muted</code> custom property
+  styles.css:60     [ERROR] Cannot resolve <code>--muted</code> custom property
+  styles.css:61     [ERROR] Cannot resolve <code>--hot</code> custom property
+  styles.css:62     [ERROR] Cannot resolve <code>--muted</code> custom property
+
+JQuery selector can be optimized (JavaScript and TypeScript | General)
+  Reports a duplicated jQuery selector that can be cached or a usage of an attribute or a pseudo-selector (optional).
+  Inspection ID: JSJQueryEfficiency
+
+  game.js:209     [WARNING] Duplicated jQuery selector
+  game.js:212     [WARNING] Duplicated jQuery selector
+  game.js:216     [WARNING] Duplicated jQuery selector
+
+Unused selector (CSS)
+  Reports a CSS class or an element IDs that appears in selectors but is not used in HTML.
+  Note that complete inspection results are available only when running it via Code | Inspect Code or
+  Code | Analyze Code | Run Inspection by Name.
+  Due to performance reasons, style sheet files are not inspected on the fly.
+  Inspection ID: CssUnusedSymbol
+
+  styles.css:9      [WARNING] Selector shell is never used
+  styles.css:10     [WARNING] Selector eyebrow is never used
+  styles.css:13     [WARNING] Selector tagline is never used
+  styles.css:14     [WARNING] Selector panel is never used
+  styles.css:17     [WARNING] Selector row is never used
+  styles.css:23     [WARNING] Selector cell is never used
+  styles.css:24     [WARNING] Selector primary is never used
+  styles.css:26     [WARNING] Selector ghost is never used
+  styles.css:27     [WARNING] Selector hint is never used
+  styles.css:30     [WARNING] Selector hud is never used
+  styles.css:34     [WARNING] Selector timebar is never used
+  styles.css:35     [WARNING] Selector timeFill is never used
+  styles.css:37     [WARNING] Selector board is never used
+  styles.css:38     [WARNING] Selector cell is never used
+  styles.css:41     [WARNING] Selector key is never used
+  styles.css:42     [WARNING] Selector cell is never used
+  styles.css:43     [WARNING] Selector cell is never used
+  styles.css:43     [WARNING] Selector hot is never used
+  styles.css:45     [WARNING] Selector cell is never used
+  styles.css:45     [WARNING] Selector gold is never used
+  styles.css:47     [WARNING] Selector cell is never used
+  styles.css:47     [WARNING] Selector decoy is never used
+  styles.css:48     [WARNING] Selector cell is never used
+  styles.css:48     [WARNING] Selector pop is never used
+  styles.css:49     [WARNING] Selector cell is never used
+  styles.css:49     [WARNING] Selector shake is never used
+  styles.css:52     [WARNING] Selector announce is never used
+  styles.css:53     [WARNING] Selector hidden is never used
+  styles.css:54     [WARNING] Selector result is never used
+  styles.css:55     [WARNING] Selector resultStats is never used
+  styles.css:56     [WARNING] Selector row is never used
+  styles.css:59     [WARNING] Selector scores is never used
+  styles.css:60     [WARNING] Selector empty is never used
+  styles.css:62     [WARNING] Selector meta is never used
+  styles.css:64     [WARNING] Selector cell is never used
+

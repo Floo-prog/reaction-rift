@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reaction Rift — Cloud9 Booth Mini Game</title>
+    <meta name="description"
+          content="Reaction Rift: a 45-second booth reaction game. Hit the glowing rifts, dodge the decoys, chase the local leaderboard.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="shell">
+    <header>
+        <p class="eyebrow">CLOUD9 BOOTH · EVENT MINI GAME</p>
+        <h1>Reaction <span>Rift</span></h1>
+        <p class="tagline">45 seconds. Hit every glowing rift ◆, dodge the gray decoys ✕,
+            grab gold ★ for bonus points. Faster hits and longer streaks score more.</p>
+    </header>
+
+    <section id="attract" class="panel">
+        <label for="playerName">Player name (for the booth leaderboard)</label>
+        <div class="row">
+            <input id="playerName" maxlength="12" placeholder="PLAYER" autocomplete="off">
+            <button id="start" class="primary">▶ Start 45s run</button>
+            <button id="mute" aria-pressed="false" title="Toggle sound">🔊 Sound on</button>
+        </div>
+        <p class="hint">Mouse, touch, or keyboard: keys <kbd>1</kbd>–<kbd>4</kbd> <kbd>Q</kbd>–<kbd>R</kbd>
+            <kbd>A</kbd>–<kbd>F</kbd> <kbd>Z</kbd>–<kbd>V</kbd> map to the grid. No tutorial needed — just react.</p>
+    </section>
+
+    <section class="hud" aria-label="Game status">
+        <div><span>Score</span><strong id="hudScore">0</strong></div>
+        <div><span>Streak</span><strong id="hudStreak">0</strong></div>
+        <div><span>Multiplier</span><strong id="hudMult">×1</strong></div>
+        <div><span>Time</span><strong id="hudTime">45</strong></div>
+        <div><span>Last hit</span><strong id="hudReact">—</strong></div>
+    </section>
+    <div class="timebar">
+        <div id="timeFill"></div>
+    </div>
+
+    <div id="board" role="grid" aria-label="Reaction Rift board"></div>
+    <p id="announce" class="announce" aria-live="polite">Press Start when ready.</p>
+
+    <section id="result" class="panel hidden" aria-live="polite">
+        <h2 id="resultTitle">Run complete</h2>
+        <p id="resultStats"></p>
+        <div class="row">
+            <button id="again" class="primary">↻ Play again</button>
+            <button id="nextPlayer">Next player (reset)</button>
+        </div>
+    </section>
+
+    <section class="panel leaderboard">
+        <h2>🏆 Booth leaderboard <small>(stored locally — works offline, no Wi-Fi needed)</small></h2>
+        <ol id="scores">
+            <li class="empty">No runs yet. Be the first name on the board.</li>
+        </ol>
+        <button id="clearScores" class="ghost">Clear leaderboard (booth staff)</button>
+    </section>
+
+    <footer>Original game, artwork and names. No external assets, accounts or network needed.
+        Built for repeated booth play: clean reset between players.
+    </footer>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
